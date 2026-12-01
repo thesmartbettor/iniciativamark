@@ -12,6 +12,12 @@
       "quartil": 1,
       "bova11": 1.0,
       "selic": 0.0
+    },
+    "2026-12": {
+      "calculado_em": "2026-12-01",
+      "quartil": 1,
+      "bova11": 1.0,
+      "selic": 0.0
     }
   }
 }
