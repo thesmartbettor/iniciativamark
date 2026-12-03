@@ -1,7 +1,7 @@
 {
  "inicio": "2026-11-01",
  "capital": 100000.0,
- "atualizado_em": "2026-12-03 11:29",
+ "atualizado_em": "2026-12-03 18:04",
  "nota": "Valores brutos, antes de imposto de renda e custos de corretagem e custódia.",
  "status": "ativo",
  "ultimo_pregao": "2026-12-03",
@@ -52,7 +52,7 @@
    107950.44,
    105435.25,
    104392.37,
-   104097.91
+   103153.18
   ],
   "Tesouro Selic": [
    100000.0,
@@ -100,7 +100,7 @@
    107744.26,
    105498.73,
    104286.86,
-   104085.84
+   103159.17
   ],
   "SMAL11": [
    100000.0,
@@ -124,7 +124,7 @@
    121703.9,
    118287.34,
    115746.82,
-   116371.0
+   114148.05
   ]
  },
  "mensal": {
@@ -135,7 +135,7 @@
   "series": {
    "MARK": [
     7.95,
-    -3.57
+    -4.44
    ],
    "Tesouro Selic": [
     0.92,
@@ -143,18 +143,18 @@
    ],
    "Ibovespa": [
     7.74,
-    -3.4
+    -4.26
    ],
    "SMAL11": [
     21.7,
-    -4.38
+    -6.21
    ]
   }
  },
  "posicao": {
   "bova11_cotas": 613.4593,
-  "bova11_preco": 169.69,
-  "bova11_valor": 104097.91,
+  "bova11_preco": 168.15,
+  "bova11_valor": 103153.18,
   "selic_valor": 0.0
  },
  "rebalanceamentos": [
