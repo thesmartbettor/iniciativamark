@@ -1,7 +1,7 @@
 {
  "inicio": "2026-11-01",
  "capital": 100000.0,
- "atualizado_em": "2026-12-04 23:58",
+ "atualizado_em": "2026-12-05 16:52",
  "nota": "Valores brutos, antes de imposto de renda e custos de corretagem e custódia.",
  "status": "ativo",
  "ultimo_pregao": "2026-12-04",
@@ -104,7 +104,7 @@
    105498.73,
    104286.86,
    103125.74,
-   102872.9
+   102873.21
   ],
   "SMAL11": [
    100000.0,
